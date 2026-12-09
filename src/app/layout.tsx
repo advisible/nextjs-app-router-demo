@@ -12,9 +12,11 @@ export const metadata: Metadata = {
 
 export default function RootLayout({
     children,
-}: Readonly<{ children: React.ReactNode }>) {
+}: {
+    children: React.ReactNode
+}) {
     return (
-        <html>
+        <html lang="en">
             <Script src="/main.js" />
             <body>
                 <header>
